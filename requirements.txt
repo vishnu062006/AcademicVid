@@ -1,12 +1,17 @@
+# Pinned to the versions the app is tested with. Streamlit Cloud reinstalls everything
+# whenever the app wakes up or restarts, so a ">=" here means "whatever came out last
+# night" - PyMuPDF 2.x (Nov 2026) pulled in onnxruntime and other heavy extras and the
+# app stopped starting. Upgrade on purpose: change a version, test locally, then push.
 streamlit==1.31.1
-google-generativeai>=0.7.0
-edge-tts>=7.3.0
-pdfplumber>=0.11.0
-PyMuPDF>=1.24.3
-pillow>=10.4.0
+google-generativeai==0.8.6
+edge-tts==7.3.1
+pdfplumber==0.11.8
+PyMuPDF==1.26.5
+pillow==10.4.0
 moviepy==1.0.3
-pydantic>=2.6.0
+pydantic==2.7.1
 python-dotenv==1.0.1
-numpy>=1.26.4
-python-pptx>=0.6.23
-fpdf2>=2.8.4
+numpy==1.26.4
+python-pptx==1.0.2
+fpdf2==2.8.4
+imageio-ffmpeg==0.6.0
