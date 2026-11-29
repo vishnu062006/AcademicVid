@@ -751,7 +751,8 @@ def execute_ai_structuring(selection: dict, language: str) -> None:
             else:
                 clean_text = selection.get("text") or ""
             if not clean_text.strip():
-                raise FriendlyError("err_no_text")
+                raise FriendlyError("err_no_text_admin" if st.session_state.get("active_page") == "admin"
+                                    else "err_no_text")
             status.write(t("status_structure"))
             chapter = cached_structure_chapter(clean_text, language, mode)
             if not getattr(chapter, "sections", None):
@@ -1318,7 +1319,7 @@ def render_page(sources) -> None:
         st.markdown(f'<div class="step-label">{t("setup_step")}</div>', unsafe_allow_html=True)
         st.markdown(f'<div class="section-heading">{t("setup_heading")}</div>', unsafe_allow_html=True)
         st.markdown(
-            f'<div class="section-description">{t("setup_desc")}</div>',
+            f'<div class="section-description">{t("setup_desc_admin" if "Notes" in sources else "setup_desc")}</div>',
             unsafe_allow_html=True,
         )
 

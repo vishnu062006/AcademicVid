@@ -1,5 +1,5 @@
 # Keeps the Streamlit Community Cloud app from sleeping (it sleeps after ~12 h with no
-# visitors). Visits the app in a headless browser every 6 hours and clicks the wake-up
+# visitors). Visits the app in a headless browser every 2 hours and clicks the wake-up
 # button if needed. Free on GitHub Actions for public repos.
 #
 # One-time setup: GitHub repo -> Settings -> Secrets and variables -> Actions -> Variables
@@ -12,7 +12,10 @@ name: Keep app awake
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours, at minute 17 (the top of the hour is busy)
+    # Every 2 hours, at minute 17 (the top of the hour is busy). GitHub often starts scheduled
+    # runs hours late (gaps of 8-14 h were seen with a 6 h schedule), and Streamlit sleeps
+    # after about 12 h without visitors, so the schedule must leave a wide margin.
+    - cron: "17 */2 * * *"
   workflow_dispatch: {}
 
 permissions:

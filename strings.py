@@ -81,6 +81,10 @@ STRINGS = {
         "setup_step": "Step 01 / Choose your material",
         "setup_heading": "What do you want to learn today?",
         "setup_desc": (
+            "Choose a chapter from the library or upload a PDF. "
+            "We’ll decide how to study it in the next step."
+        ),
+        "setup_desc_admin": (
             "Choose a library chapter, upload a PDF, photograph your handwritten notes, or type your own topics. "
             "We’ll decide how to study it in the next step."
         ),
@@ -120,7 +124,8 @@ STRINGS = {
         "status_extract": "Extracting readable text from the PDF.",
         "status_structure": "Structuring the chapter into a lesson with AI.",
         "status_lesson_ready": "Lesson prepared — starting generation",
-        "err_no_text": "No readable text was found. If this is a scanned or photographed document, use \u201cHandwritten notes\u201d instead.",
+        "err_no_text": "No readable text was found in this PDF. It may be a scanned copy: please try a PDF where the text can be selected, or pick the chapter from the library.",
+        "err_no_text_admin": "No readable text was found. If this is a scanned or photographed document, use \u201cHandwritten notes\u201d instead.",
         "err_no_sections": "The AI did not return any lesson sections. Please try again.",
         "err_prepare": "Could not prepare the script: {error}",
         "status_building": "Building your learning resource…",
@@ -269,6 +274,10 @@ STRINGS = {
         "setup_step": "ಹಂತ 01 / ನಿಮ್ಮ ಸಾಮಗ್ರಿಯನ್ನು ಆರಿಸಿ",  # NEEDS REVIEW
         "setup_heading": "ಇಂದು ನೀವು ಏನು ಕಲಿಯಲು ಬಯಸುತ್ತೀರಿ?",  # NEEDS REVIEW
         "setup_desc": (  # NEEDS REVIEW
+            "ಗ್ರಂಥಾಲಯದಿಂದ ಅಧ್ಯಾಯ ಆರಿಸಿ ಅಥವಾ PDF ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. "
+            "ಅದನ್ನು ಹೇಗೆ ಕಲಿಯಬೇಕೆಂದು ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಆರಿಸೋಣ."
+        ),
+        "setup_desc_admin": (  # NEEDS REVIEW
             "ಗ್ರಂಥಾಲಯದ ಅಧ್ಯಾಯ ಆರಿಸಿ, PDF ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಕೈಬರಹದ ಟಿಪ್ಪಣಿಯ ಫೋಟೋ ಹಾಕಿ, ಅಥವಾ ನಿಮ್ಮ ವಿಷಯಗಳನ್ನು ಬರೆಯಿರಿ. "
             "ಅದನ್ನು ಹೇಗೆ ಕಲಿಯಬೇಕೆಂದು ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಆರಿಸೋಣ."
         ),
@@ -308,7 +317,8 @@ STRINGS = {
         "status_extract": "PDF ನಿಂದ ಓದಬಹುದಾದ ಪಠ್ಯವನ್ನು ತೆಗೆಯಲಾಗುತ್ತಿದೆ.",  # NEEDS REVIEW
         "status_structure": "AI ಬಳಸಿ ಅಧ್ಯಾಯವನ್ನು ಪಾಠವಾಗಿ ರೂಪಿಸಲಾಗುತ್ತಿದೆ.",  # NEEDS REVIEW
         "status_lesson_ready": "ಪಾಠ ಸಿದ್ಧವಾಗಿದೆ — ರಚನೆ ಆರಂಭವಾಗುತ್ತಿದೆ",  # NEEDS REVIEW
-        "err_no_text": "ಓದಬಹುದಾದ ಪಠ್ಯ ಸಿಗಲಿಲ್ಲ. ಇದು ಸ್ಕ್ಯಾನ್ ಅಥವಾ ಫೋಟೋ ದಾಖಲೆಯಾಗಿದ್ದರೆ, “ಕೈಬರಹದ ಟಿಪ್ಪಣಿ” ಆಯ್ಕೆ ಬಳಸಿ.",  # NEEDS REVIEW
+        "err_no_text": "ಈ PDF ನಲ್ಲಿ ಓದಬಹುದಾದ ಪಠ್ಯ ಸಿಗಲಿಲ್ಲ. ಇದು ಸ್ಕ್ಯಾನ್ ಪ್ರತಿ ಇರಬಹುದು: ಪಠ್ಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಬಹುದಾದ PDF ಬಳಸಿ, ಅಥವಾ ಗ್ರಂಥಾಲಯದಿಂದ ಅಧ್ಯಾಯ ಆರಿಸಿ.",  # NEEDS REVIEW
+        "err_no_text_admin": "ಓದಬಹುದಾದ ಪಠ್ಯ ಸಿಗಲಿಲ್ಲ. ಇದು ಸ್ಕ್ಯಾನ್ ಅಥವಾ ಫೋಟೋ ದಾಖಲೆಯಾಗಿದ್ದರೆ, “ಕೈಬರಹದ ಟಿಪ್ಪಣಿ” ಆಯ್ಕೆ ಬಳಸಿ.",  # NEEDS REVIEW
         "err_no_sections": "AI ಯಾವುದೇ ಪಾಠ ವಿಭಾಗಗಳನ್ನು ನೀಡಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",  # NEEDS REVIEW
         "err_prepare": "ಪಾಠದ ಸ್ಕ್ರಿಪ್ಟ್ ಸಿದ್ಧಪಡಿಸಲು ಆಗಲಿಲ್ಲ: {error}",  # NEEDS REVIEW
         "status_building": "ನಿಮ್ಮ ಕಲಿಕಾ ಸಾಮಗ್ರಿಯನ್ನು ರಚಿಸಲಾಗುತ್ತಿದೆ…",  # NEEDS REVIEW
