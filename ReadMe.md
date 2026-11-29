@@ -42,19 +42,6 @@ science-style "concept and example".
 
 ---
 
-## 🔐 Team page (`/bmsce`)
-
-`https://academicvid.streamlit.app/bmsce` is a password-protected page for the development team.
-It is not linked anywhere on the main page. It has everything the main page has, plus:
-
-* ✍️ **Handwritten notes** — photos of notes are read with Gemini (OCR) and turned into a lesson
-* 🧩 **Custom topics** — type a list of topics (for example CSE subjects) and get a lesson that covers them
-
-The password is **not** in the code. It comes from the `ADMIN_PASSWORD` secret (see Setup).
-Without it the page stays locked.
-
----
-
 ## ⚙️ How it works
 
 ```text
@@ -212,7 +199,7 @@ see [COSTS.md](COSTS.md) for the full estimate.
 
 ## 👨‍💻 Author
 
-Built by **Vishnu Mashalkar** as an AI-powered educational technology project focused on making textbook learning more accessible and engaging.
+Built by **Vishnu Mashalkar** and **Vachana M H** under the guidance of **Dr. Namratha M** as an AI-powered educational technology project focused on making textbook learning more accessible and engaging.
 
 ---
 
