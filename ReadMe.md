@@ -1,8 +1,10 @@
-# AcademicVid 📚🎥
+# Arivu (ಅರಿವು) 📚🎥
 
-### Turn a textbook chapter into a narrated lesson, in English or Kannada.
+### AI lessons in English and Kannada.
 
-**AcademicVid** helps Karnataka school teachers turn a textbook chapter into a ready-to-use lesson:
+*Arivu (ಅರಿವು) means knowledge, understanding in Kannada.*
+
+**Arivu** helps Karnataka school teachers turn a textbook chapter into a ready-to-use lesson:
 a narrated video, a presentation with the voice built in, printable study notes, flashcards and a
 short quiz. Everything works in **English and Kannada**.
 

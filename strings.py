@@ -1,5 +1,5 @@
 """
-All visible UI text for AcademicVid, in English and Kannada.
+All visible UI text for Arivu, in English and Kannada.
 
 Usage in app.py:
     from strings import t
@@ -10,7 +10,7 @@ Rules:
 - English is the master list. Every key must exist in English.
 - If a key is missing in Kannada, t() silently shows the English text.
 - If a key is missing everywhere, t() returns the key itself (never crashes).
-- Do not translate the brand name "AcademicVid".
+- Do not translate the brand name "Arivu" (it is already Kannada: ಅರಿವು, knowledge).
 - Every Kannada line is marked "# NEEDS REVIEW": a native speaker must check
   the wording before the pilot.
 """

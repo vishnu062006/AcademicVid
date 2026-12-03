@@ -6,7 +6,7 @@ file names.
 """
 import re
 
-APP_NAME = "AcademicVid"
+APP_NAME = "Arivu"
 
-# Download file names, e.g. "academicvid_lesson.mp4". Safe characters only.
+# Download file names, e.g. "arivu_lesson.mp4". Safe characters only.
 FILE_PREFIX = re.sub(r"[^a-z0-9]+", "_", APP_NAME.lower()).strip("_") or "lesson"

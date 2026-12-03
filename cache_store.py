@@ -61,7 +61,10 @@ OUTPUT_FORMAT_VERSION = "2"
 def output_path(chapter, language: str, kind: str, ext: str) -> str:
     """Where the finished file for this exact lesson lives (it may not exist yet)."""
     content = json.dumps(chapter.model_dump(), ensure_ascii=False, sort_keys=True)
-    key = _sha("|".join((OUTPUT_FORMAT_VERSION, kind, language, content)))
+    # APP_NAME is part of the key: it is printed on the slides and notes, so a rename
+    # must not reuse files that carry the old name.
+    from branding import APP_NAME
+    key = _sha("|".join((OUTPUT_FORMAT_VERSION, APP_NAME, kind, language, content)))
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     return os.path.join(OUTPUT_DIR, "{}_{}.{}".format(kind, key, ext))
 

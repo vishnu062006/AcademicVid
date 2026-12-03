@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright
 
 WAKE_TEXT = "get this app back up"     # part of the button label on the sleep page
 ERROR_TEXT = "Error running app"        # Streamlit Cloud's "Oh no." page: the app crashed
-APP_TEXT = "AcademicVid"                # shown by our own app once it has loaded
+APP_TEXT = "Arivu"                      # shown by our own app once it has loaded (branding.APP_NAME)
 LOAD_TIMEOUT_MS = 60_000
 WAKE_WAIT_SECONDS = 180                 # waking can take a couple of minutes ("in the oven")
 BOOT_WAIT_SECONDS = 240                 # after waking, how long the app may take to start
